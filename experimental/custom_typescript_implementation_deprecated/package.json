@@ -1,0 +1,43 @@
+{
+  "name": "bybit-jupiter-arb",
+  "version": "1.0.0",
+  "description": "CEX-DEX Arbitrage between Bybit and Jupiter on Solana",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "test": "jest",
+    "benchmark": "ts-node src/analysis/latency-benchmark.ts",
+    "quick-latency-test": "ts-node src/quick-latency-test.ts",
+    "latency-report": "ts-node src/analysis/latency-report.ts",
+    "test-jupiter-routing": "ts-node src/test-jupiter-routing.ts",
+    "clean-routing-test": "ts-node src/clean-routing-test.ts",
+    "test-connections": "ts-node src/test-connections.ts",
+    "test-bybit": "ts-node src/test-bybit-api.ts",
+    "test-jupiter": "ts-node src/test-jupiter-api.ts",
+    "check-balances": "ts-node src/check-balances.ts",
+    "request-sol": "ts-node src/request-sol.ts",
+    "create-usdc-account": "ts-node src/create-usdc-account.ts",
+    "swap-sol-to-usdc": "ts-node src/swap-sol-to-usdc.ts"
+  },
+  "dependencies": {
+    "@jup-ag/api": "^6.0.10",
+    "@solana/spl-token": "^0.4.13",
+    "@solana/web3.js": "^1.87.6",
+    "axios": "^1.6.2",
+    "bignumber.js": "^9.1.2",
+    "bs58": "^5.0.0",
+    "bybit-api": "^3.7.1",
+    "dotenv": "^16.3.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.11",
+    "@types/node": "^22.15.2",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.1"
+  }
+}

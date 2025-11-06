@@ -1,0 +1,182 @@
+[
+  [
+    {
+      "out_amount": 148920159,
+      "price_per_sol": 148.920159,
+      "route_count": 2,
+      "market_infos": [],
+      "name": "Default Auto-Routing"
+    },
+    {
+      "out_amount": 148869129,
+      "price_per_sol": 148.869129,
+      "route_count": 1,
+      "only_direct": true,
+      "excluded_dexes": null,
+      "market_infos": [],
+      "name": "Direct Routes Only"
+    }
+  ],
+  [
+    {
+      "out_amount": 148869129,
+      "price_per_sol": 148.869129,
+      "route_count": 1,
+      "market_infos": [],
+      "name": "Default Auto-Routing"
+    },
+    {
+      "out_amount": 148907000,
+      "price_per_sol": 148.907,
+      "route_count": 1,
+      "only_direct": true,
+      "excluded_dexes": null,
+      "market_infos": [],
+      "name": "Direct Routes Only"
+    }
+  ],
+  [
+    {
+      "out_amount": 148869129,
+      "price_per_sol": 148.869129,
+      "route_count": 1,
+      "market_infos": [],
+      "name": "Default Auto-Routing"
+    },
+    {
+      "out_amount": 148907000,
+      "price_per_sol": 148.907,
+      "route_count": 1,
+      "only_direct": true,
+      "excluded_dexes": null,
+      "market_infos": [],
+      "name": "Direct Routes Only"
+    }
+  ],
+  [
+    {
+      "out_amount": 148869025,
+      "price_per_sol": 148.869025,
+      "route_count": 1,
+      "market_infos": [],
+      "name": "Default Auto-Routing"
+    },
+    {
+      "out_amount": 148871000,
+      "price_per_sol": 148.871,
+      "route_count": 1,
+      "only_direct": true,
+      "excluded_dexes": null,
+      "market_infos": [],
+      "name": "Direct Routes Only"
+    }
+  ],
+  [
+    {
+      "out_amount": 148921626,
+      "price_per_sol": 148.921626,
+      "route_count": 2,
+      "market_infos": [],
+      "name": "Default Auto-Routing"
+    },
+    {
+      "out_amount": 148870530,
+      "price_per_sol": 148.87053,
+      "route_count": 1,
+      "only_direct": true,
+      "excluded_dexes": null,
+      "market_infos": [],
+      "name": "Direct Routes Only"
+    }
+  ],
+  [
+    {
+      "out_amount": 148921626,
+      "price_per_sol": 148.921626,
+      "route_count": 2,
+      "market_infos": [],
+      "name": "Default Auto-Routing"
+    },
+    {
+      "out_amount": 148870530,
+      "price_per_sol": 148.87053,
+      "route_count": 1,
+      "only_direct": true,
+      "excluded_dexes": null,
+      "market_infos": [],
+      "name": "Direct Routes Only"
+    }
+  ],
+  [
+    {
+      "out_amount": 148869129,
+      "price_per_sol": 148.869129,
+      "route_count": 1,
+      "market_infos": [],
+      "name": "Default Auto-Routing"
+    },
+    {
+      "out_amount": 148907000,
+      "price_per_sol": 148.907,
+      "route_count": 1,
+      "only_direct": true,
+      "excluded_dexes": null,
+      "market_infos": [],
+      "name": "Direct Routes Only"
+    }
+  ],
+  [
+    {
+      "out_amount": 148870530,
+      "price_per_sol": 148.87053,
+      "route_count": 1,
+      "market_infos": [],
+      "name": "Default Auto-Routing"
+    },
+    {
+      "out_amount": 148929561,
+      "price_per_sol": 148.929561,
+      "route_count": 1,
+      "only_direct": true,
+      "excluded_dexes": null,
+      "market_infos": [],
+      "name": "Direct Routes Only"
+    }
+  ],
+  [
+    {
+      "out_amount": 148869129,
+      "price_per_sol": 148.869129,
+      "route_count": 1,
+      "market_infos": [],
+      "name": "Default Auto-Routing"
+    },
+    {
+      "out_amount": 148869025,
+      "price_per_sol": 148.869025,
+      "route_count": 1,
+      "only_direct": true,
+      "excluded_dexes": null,
+      "market_infos": [],
+      "name": "Direct Routes Only"
+    }
+  ],
+  [
+    {
+      "out_amount": 148870530,
+      "price_per_sol": 148.87053,
+      "route_count": 1,
+      "market_infos": [],
+      "name": "Default Auto-Routing"
+    },
+    {
+      "out_amount": 148918714,
+      "price_per_sol": 148.918714,
+      "route_count": 1,
+      "only_direct": true,
+      "excluded_dexes": null,
+      "market_infos": [],
+      "name": "Direct Routes Only"
+    }
+  ]
+]

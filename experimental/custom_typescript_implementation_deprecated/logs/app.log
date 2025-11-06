@@ -1,0 +1,766 @@
+[2025-04-26 17:46:55] INFO: Starting Bybit-Jupiter Arbitrage Bot
+[2025-04-26 17:46:55] INFO: Using minimum profitability threshold: 0.50%
+[2025-04-26 17:46:55] INFO: Running in TESTNET/DEVNET mode
+[2025-04-26 17:46:55] INFO: Running in MONITOR-ONLY mode - trades will NOT be executed
+[2025-04-26 17:46:55] INFO: Trading pair: SOL/USDC with order amount: 0.1 SOL
+[2025-04-26 17:46:55] INFO: Execution interval: 5000ms
+[2025-04-26 17:46:55] INFO: Initializing Bybit connector...
+[2025-04-26 17:46:55] INFO: Using custom Bybit API endpoint: https://api-testnet.bybit.com
+[2025-04-26 17:46:55] INFO: Initializing Bybit connector for SOLUSDC on testnet
+[2025-04-26 17:46:55] INFO: Running in MONITOR-ONLY mode - trades will not be executed
+[2025-04-26 17:46:55] WARN: Bybit API key validation SKIPPED for testing
+[2025-04-26 17:46:55] WARN: Bybit connector running in MONITOR-ONLY mode - account validation skipped
+[2025-04-26 17:46:55] INFO: Initializing Jupiter connector...
+[2025-04-26 17:46:55] INFO: Using devnet environment
+[2025-04-26 17:46:55] INFO: Using devnet token addresses
+[2025-04-26 17:46:55] INFO: SOL mint address: So11111111111111111111111111111111111111112
+[2025-04-26 17:46:55] INFO: USDC mint address: EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v
+[2025-04-26 17:46:55] INFO: Using Jupiter-supported USDC mint address for devnet
+[2025-04-26 17:46:55] INFO: Initializing arbitrage strategy...
+[2025-04-26 17:46:55] INFO: Arbitrage strategy initialized in MONITOR-ONLY mode - trades will NOT be executed
+[2025-04-26 17:46:55] INFO: Starting arbitrage strategy for SOL/USDC
+[2025-04-26 17:46:55] INFO: Min profitability: 0.5%, Order amount: 0.1 SOL
+[2025-04-26 17:46:55] INFO: Bybit market data API accessible
+[2025-04-26 17:46:55] INFO: Current SOLUSDC price: 150.91
+[2025-04-26 17:46:55] INFO: Bybit connector initialized for SOLUSDC
+[2025-04-26 17:46:55] INFO: Trading pair details: {"symbol":"SOLUSDC","baseCoin":"SOL","quoteCoin":"USDC","innovation":"0","status":"Trading","marginTrading":"utaOnly","stTag":"0","lotSizeFilter":{"basePrecision":"0.0001","quotePrecision":"0.0000001","minOrderQty":"0.0055","maxOrderQty":"10000","minOrderAmt":"0.0000001","maxOrderAmt":"10000"},"priceFilter":{"tickSize":"0.001"},"riskParameters":{"priceLimitRatioX":"0.9","priceLimitRatioY":"0.1"}}
+[2025-04-26 17:46:56] INFO: Jupiter connector initialized. Wallet: H9ZrtmHXE68vMHGWtwC7dfVkaX8V9vRQrAowTN9KXndN
+[2025-04-26 17:46:56] INFO: Wallet SOL balance: 1.99795572 SOL
+[2025-04-26 17:46:56] INFO: Jupiter fee optimization enabled: Using manual routing to avoid 0.1% fee
+[2025-04-26 17:46:56] INFO: Route priority set: Orca, Raydium, Serum
+[2025-04-26 17:46:56] INFO: Fee optimization level: basic
+[2025-04-26 17:46:56] INFO: Using legacy transactions for devnet to avoid address table errors
+[2025-04-26 17:46:56] INFO: Using direct Jupiter devnet API call for quote
+[2025-04-26 17:46:56] INFO: Jupiter API Request: EPjFWdd5Au... → So11111111... | Amount: 14.9661 USDC or 0.0149661 SOL
+[2025-04-26 17:46:56] INFO: Jupiter connector initialized. Wallet: H9ZrtmHXE68vMHGWtwC7dfVkaX8V9vRQrAowTN9KXndN
+[2025-04-26 17:46:56] INFO: Wallet SOL balance: 1.99795572 SOL
+[2025-04-26 17:46:56] INFO: Jupiter fee optimization enabled: Using manual routing to avoid 0.1% fee
+[2025-04-26 17:46:56] INFO: Route priority set: Orca, Raydium, Serum
+[2025-04-26 17:46:56] INFO: Fee optimization level: basic
+[2025-04-26 17:46:56] INFO: Using legacy transactions for devnet to avoid address table errors
+[2025-04-26 17:46:56] INFO: Using direct Jupiter devnet API call for quote
+[2025-04-26 17:46:56] INFO: Jupiter API Request: So11111111... → EPjFWdd5Au... | Amount: 100 USDC or 0.1 SOL
+[2025-04-26 17:46:56] INFO: Jupiter Quote: 14.9661 USDC → 0.100277073 SOL
+[2025-04-26 17:46:56] INFO: Jupiter Quote: 0.1 SOL → 14.923539 USDC
+[2025-04-26 17:46:56] INFO: Price comparison - Bybit sell: 148.308, Jupiter buy: 149.23539
+[2025-04-26 17:46:56] INFO: Price comparison - Jupiter sell: 0.00670028083468639124, Bybit buy: 149.661
+[2025-04-26 17:46:56] WARN: Arbitrage: Buy SOL on Bybit ($14.9810661) → Sell on Jupiter ($14.923539) | Profit: $-0.0575271 (-0.3840%)
+[2025-04-26 17:46:56] WARN: Arbitrage: Buy USDC on Jupiter ($14.9661) → Sell on Bybit ($14.8159692) | Profit: $-0.1501308 (-1.0031%)
+[2025-04-26 17:47:01] INFO: Using direct Jupiter devnet API call for quote
+[2025-04-26 17:47:01] INFO: Jupiter API Request: So11111111... → EPjFWdd5Au... | Amount: 100 USDC or 0.1 SOL
+[2025-04-26 17:47:01] INFO: Using direct Jupiter devnet API call for quote
+[2025-04-26 17:47:01] INFO: Jupiter API Request: EPjFWdd5Au... → So11111111... | Amount: 14.9661 USDC or 0.0149661 SOL
+[2025-04-26 17:47:02] INFO: Jupiter Quote: 14.9661 USDC → 0.100305456 SOL
+[2025-04-26 17:47:02] INFO: Jupiter Quote: 0.1 SOL → 14.921956 USDC
+[2025-04-26 17:47:02] INFO: Price comparison - Bybit sell: 148.308, Jupiter buy: 149.21956
+[2025-04-26 17:47:02] INFO: Price comparison - Jupiter sell: 0.00670217732074488344, Bybit buy: 149.661
+[2025-04-26 17:47:02] WARN: Arbitrage: Buy SOL on Bybit ($14.9810661) → Sell on Jupiter ($14.921956) | Profit: $-0.0591101 (-0.3946%)
+[2025-04-26 17:47:02] WARN: Arbitrage: Buy USDC on Jupiter ($14.9661) → Sell on Bybit ($14.8159692) | Profit: $-0.1501308 (-1.0031%)
+[2025-04-26 17:47:07] INFO: Using direct Jupiter devnet API call for quote
+[2025-04-26 17:47:07] INFO: Jupiter API Request: So11111111... → EPjFWdd5Au... | Amount: 100 USDC or 0.1 SOL
+[2025-04-26 17:47:07] INFO: Using direct Jupiter devnet API call for quote
+[2025-04-26 17:47:07] INFO: Jupiter API Request: EPjFWdd5Au... → So11111111... | Amount: 14.9661 USDC or 0.0149661 SOL
+[2025-04-26 17:47:07] INFO: Jupiter Quote: 0.1 SOL → 14.923594 USDC
+[2025-04-26 17:47:07] INFO: Jupiter Quote: 14.9661 USDC → 0.100276935 SOL
+[2025-04-26 17:47:07] INFO: Price comparison - Bybit sell: 148.308, Jupiter buy: 149.23594
+[2025-04-26 17:47:07] INFO: Price comparison - Jupiter sell: 0.00670027161384729489, Bybit buy: 149.661
+[2025-04-26 17:47:07] WARN: Arbitrage: Buy SOL on Bybit ($14.9810661) → Sell on Jupiter ($14.923594) | Profit: $-0.0574721 (-0.3836%)
+[2025-04-26 17:47:07] WARN: Arbitrage: Buy USDC on Jupiter ($14.9661) → Sell on Bybit ($14.8159692) | Profit: $-0.1501308 (-1.0031%)
+[2025-04-26 17:47:11] INFO: Using direct Jupiter devnet API call for quote
+[2025-04-26 17:47:11] INFO: Jupiter API Request: So11111111... → EPjFWdd5Au... | Amount: 100 USDC or 0.1 SOL
+[2025-04-26 17:47:11] INFO: Using direct Jupiter devnet API call for quote
+[2025-04-26 17:47:11] INFO: Jupiter API Request: EPjFWdd5Au... → So11111111... | Amount: 14.9661 USDC or 0.0149661 SOL
+[2025-04-26 17:47:12] INFO: Jupiter Quote: 14.9661 USDC → 0.100282209 SOL | Impact: 0.2015%
+[2025-04-26 17:47:12] INFO: Jupiter Quote: 0.1 SOL → 14.923657 USDC
+[2025-04-26 17:47:12] INFO: Price comparison - Bybit sell: 148.308, Jupiter buy: 149.23657
+[2025-04-26 17:47:12] INFO: Price comparison - Jupiter sell: 0.00670062401026319482, Bybit buy: 149.661
+[2025-04-26 17:47:12] WARN: Arbitrage: Buy SOL on Bybit ($14.9810661) → Sell on Jupiter ($14.923657) | Profit: $-0.0574091 (-0.3832%)
+[2025-04-26 17:47:12] WARN: Arbitrage: Buy USDC on Jupiter ($14.9661) → Sell on Bybit ($14.8159692) | Profit: $-0.1501308 (-1.0031%)
+[2025-04-26 17:47:16] INFO: Using direct Jupiter devnet API call for quote
+[2025-04-26 17:47:16] INFO: Jupiter API Request: So11111111... → EPjFWdd5Au... | Amount: 100 USDC or 0.1 SOL
+[2025-04-26 17:47:16] INFO: Using direct Jupiter devnet API call for quote
+[2025-04-26 17:47:16] INFO: Jupiter API Request: EPjFWdd5Au... → So11111111... | Amount: 14.9661 USDC or 0.0149661 SOL
+[2025-04-26 17:47:17] INFO: Jupiter Quote: 14.9661 USDC → 0.100272168 SOL
+[2025-04-26 17:47:17] INFO: Jupiter Quote: 0.1 SOL → 14.924785 USDC
+[2025-04-26 17:47:17] INFO: Price comparison - Bybit sell: 148.308, Jupiter buy: 149.24785
+[2025-04-26 17:47:17] INFO: Price comparison - Jupiter sell: 0.00669995309399242288, Bybit buy: 149.661
+[2025-04-26 17:47:17] WARN: Arbitrage: Buy SOL on Bybit ($14.9810661) → Sell on Jupiter ($14.924785) | Profit: $-0.0562811 (-0.3757%)
+[2025-04-26 17:47:17] WARN: Arbitrage: Buy USDC on Jupiter ($14.9661) → Sell on Bybit ($14.8159692) | Profit: $-0.1501308 (-1.0031%)
+[2025-04-26 17:47:21] INFO: Using direct Jupiter devnet API call for quote
+[2025-04-26 17:47:21] INFO: Jupiter API Request: So11111111... → EPjFWdd5Au... | Amount: 100 USDC or 0.1 SOL
+[2025-04-26 17:47:21] INFO: Using direct Jupiter devnet API call for quote
+[2025-04-26 17:47:21] INFO: Jupiter API Request: EPjFWdd5Au... → So11111111... | Amount: 14.9661 USDC or 0.0149661 SOL
+[2025-04-26 17:47:22] INFO: Jupiter Quote: 0.1 SOL → 14.924124 USDC
+[2025-04-26 17:47:22] INFO: Jupiter Quote: 14.9661 USDC → 0.10025398 SOL
+[2025-04-26 17:47:22] INFO: Price comparison - Bybit sell: 148.308, Jupiter buy: 149.24124
+[2025-04-26 17:47:22] INFO: Price comparison - Jupiter sell: 0.00669873781412659277, Bybit buy: 149.661
+[2025-04-26 17:47:22] WARN: Arbitrage: Buy SOL on Bybit ($14.9810661) → Sell on Jupiter ($14.924124) | Profit: $-0.0569421 (-0.3801%)
+[2025-04-26 17:47:22] WARN: Arbitrage: Buy USDC on Jupiter ($14.9661) → Sell on Bybit ($14.8159692) | Profit: $-0.1501308 (-1.0031%)
+[2025-04-26 17:47:26] INFO: Using direct Jupiter devnet API call for quote
+[2025-04-26 17:47:26] INFO: Jupiter API Request: So11111111... → EPjFWdd5Au... | Amount: 100 USDC or 0.1 SOL
+[2025-04-26 17:47:26] INFO: Using direct Jupiter devnet API call for quote
+[2025-04-26 17:47:26] INFO: Jupiter API Request: EPjFWdd5Au... → So11111111... | Amount: 14.9661 USDC or 0.0149661 SOL
+[2025-04-26 17:47:27] INFO: Jupiter Quote: 14.9661 USDC → 0.10025398 SOL
+[2025-04-26 17:47:27] INFO: Jupiter Quote: 0.1 SOL → 14.924124 USDC
+[2025-04-26 17:47:27] INFO: Price comparison - Bybit sell: 148.308, Jupiter buy: 149.24124
+[2025-04-26 17:47:27] INFO: Price comparison - Jupiter sell: 0.00669873781412659277, Bybit buy: 149.661
+[2025-04-26 17:47:27] WARN: Arbitrage: Buy SOL on Bybit ($14.9810661) → Sell on Jupiter ($14.924124) | Profit: $-0.0569421 (-0.3801%)
+[2025-04-26 17:47:27] WARN: Arbitrage: Buy USDC on Jupiter ($14.9661) → Sell on Bybit ($14.8159692) | Profit: $-0.1501308 (-1.0031%)
+[2025-04-26 17:47:31] INFO: Using direct Jupiter devnet API call for quote
+[2025-04-26 17:47:31] INFO: Jupiter API Request: So11111111... → EPjFWdd5Au... | Amount: 100 USDC or 0.1 SOL
+[2025-04-26 17:47:31] INFO: Using direct Jupiter devnet API call for quote
+[2025-04-26 17:47:31] INFO: Jupiter API Request: EPjFWdd5Au... → So11111111... | Amount: 14.9661 USDC or 0.0149661 SOL
+[2025-04-26 17:47:32] INFO: Jupiter Quote: 14.9661 USDC → 0.100222511 SOL
+[2025-04-26 17:47:32] INFO: Jupiter Quote: 0.1 SOL → 14.930627 USDC
+[2025-04-26 17:47:32] INFO: Price comparison - Bybit sell: 148.308, Jupiter buy: 149.30627
+[2025-04-26 17:47:32] INFO: Price comparison - Jupiter sell: 0.00669663512872425014, Bybit buy: 149.661
+[2025-04-26 17:47:32] WARN: Arbitrage: Buy SOL on Bybit ($14.9810661) → Sell on Jupiter ($14.930627) | Profit: $-0.0504391 (-0.3367%)
+[2025-04-26 17:47:32] WARN: Arbitrage: Buy USDC on Jupiter ($14.9661) → Sell on Bybit ($14.8159692) | Profit: $-0.1501308 (-1.0031%)
+[2025-04-26 17:47:33] INFO: Received SIGINT signal. Shutting down...
+[2025-04-30 15:05:58] INFO: Testing Bybit API connection...
+[2025-04-30 15:05:58] INFO: Using Bybit endpoint: https://api.bybit.com
+[2025-04-30 15:05:58] INFO: API Key: fDyIPwshB2dNQeJLB3
+[2025-04-30 15:05:58] INFO: API Secret: nYLZ0...
+[2025-04-30 15:05:58] INFO: 
+Getting SOL/USDC market data...
+[2025-04-30 15:05:58] INFO: Market data:
+[2025-04-30 15:05:58] INFO: {
+  "symbol": "SOLUSDC",
+  "bid1Price": "142.29",
+  "bid1Size": "4.522",
+  "ask1Price": "142.3",
+  "ask1Size": "0.077",
+  "lastPrice": "142.29",
+  "prevPrice24h": "148",
+  "price24hPcnt": "-0.0386",
+  "highPrice24h": "150.4",
+  "lowPrice24h": "140.38",
+  "turnover24h": "16240546.42793",
+  "volume24h": "111165.894",
+  "usdIndexPrice": "142.263196"
+}
+[2025-04-30 15:05:58] INFO: Current SOL/USDC price: 142.29 (24h volume: 111165.894)
+[2025-04-30 15:05:58] INFO: 
+Getting account info...
+[2025-04-30 15:05:58] INFO: Bybit API connection successful!
+[2025-04-30 15:05:58] INFO: Account info: {
+  "list": [
+    {
+      "totalEquity": "48.63505071",
+      "accountIMRate": "0",
+      "totalMarginBalance": "6.59992425",
+      "totalInitialMargin": "0",
+      "accountType": "UNIFIED",
+      "totalAvailableBalance": "6.59992425",
+      "accountMMRate": "0",
+      "totalPerpUPL": "0",
+      "totalWalletBalance": "6.59992425",
+      "accountLTV": "0",
+      "totalMaintenanceMargin": "0",
+      "coin": [
+        {
+          "availableToBorrow": "",
+          "bonus": "0",
+          "accruedInterest": "0",
+          "availableToWithdraw": "",
+          "totalOrderIM": "0",
+          "equity": "0.295574",
+          "totalPositionMM": "0",
+          "usdValue": "42.03512646",
+          "unrealisedPnl": "0",
+          "collateralSwitch": false,
+          "spotHedgingQty": "0",
+          "borrowAmount": "0.000000000000000000",
+          "totalPositionIM": "0",
+          "walletBalance": "0.295574",
+          "cumRealisedPnl": "-0.000426",
+          "locked": "0",
+          "marginCollateral": true,
+          "coin": "SOL"
+        },
+        {
+          "availableToBorrow": "",
+          "bonus": "0",
+          "accruedInterest": "0",
+          "availableToWithdraw": "",
+          "totalOrderIM": "0",
+          "equity": "6.60028727",
+          "totalPositionMM": "0",
+          "usdValue": "6.59992425",
+          "unrealisedPnl": "0",
+          "collateralSwitch": true,
+          "spotHedgingQty": "0",
+          "borrowAmount": "0.000000000000000000",
+          "totalPositionIM": "0",
+          "walletBalance": "6.60028727",
+          "cumRealisedPnl": "28.70024727",
+          "locked": "0",
+          "marginCollateral": true,
+          "coin": "USDT"
+        }
+      ]
+    }
+  ]
+}
+[2025-04-30 15:05:58] INFO: Available balances:
+[2025-04-30 15:05:58] INFO: SOL: undefined (free), 0 (locked), 0.295574 (total)
+[2025-04-30 15:05:58] INFO: USDT: undefined (free), 0 (locked), 6.60028727 (total)
+[2025-04-30 15:06:16] INFO: Testing Jupiter API connection on Solana devnet...
+[2025-04-30 15:06:16] INFO: Connecting to Solana RPC: https://api.mainnet-beta.solana.com
+[2025-04-30 15:06:16] INFO: Using MOCK_JUPITER_QUOTES: false
+[2025-04-30 15:06:16] INFO: Using private key: 3gCzfTRu...
+[2025-04-30 15:06:16] INFO: Testing direct Jupiter API call
+[2025-04-30 15:06:16] INFO: Using SOL mint: So11111111111111111111111111111111111111112
+[2025-04-30 15:06:16] INFO: Using USDC mint: EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v
+[2025-04-30 15:06:16] INFO: Direct API request: {"inputMint":"So11111111111111111111111111111111111111112","outputMint":"EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v","amount":100000000,"slippageBps":100,"onlyDirectRoutes":true,"asLegacyTransaction":true,"maxAccounts":8}
+[2025-04-30 15:06:16] INFO: Direct API call successful!
+[2025-04-30 15:06:16] INFO: Response status: 200
+[2025-04-30 15:06:16] INFO: Quote data: {"inputMint":"So11111111111111111111111111111111111111112","inAmount":"100000000","outputMint":"EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v","outAmount":"14209240","otherAmountThreshold":"14067148","swapMode":"ExactIn","slippageBps":100,"platformFee":null,"priceImpactPct":"0.0004429839793999999999999998","routePlan":[{"swapInfo":{"ammKey":"CAPhoEse9xEH95XmdnJjYrZdNCA8xfUWdy3aWymHa1Vj","label":"SolFi","inputMint":"So11111111111111111111111111111111111111112","outputMint":"EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v","inAmount":"100000000","outAmount":"14209240","feeAmount":"0","feeMint":"So11111111111111111111111111111111111111112"},"percent":100}],"scoreReport":null,"contextSlot":336920980,"timeTaken":0.009090067,"swapUsdValue":"14.215537255262645200162938488","simplerRouteUsed":false,"mostReliableAmmsQuoteReport":{"info":{"Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE":"Not used","BZtgQEyS6eXUXicYPHecYQ7PybqodXQMvkjUbP4R8mUU":"Not used"}},"useIncurredSlippageForQuoting":null}
+[2025-04-30 15:06:16] INFO: Direct API price: 1 SOL = 142.092400 USDC
+[2025-04-30 15:06:16] INFO: 
+Testing with JupiterConnector:
+[2025-04-30 15:06:16] INFO: Using mainnet environment
+[2025-04-30 15:06:16] INFO: Testing SOL to USDC quote...
+[2025-04-30 15:06:16] INFO: Getting quote for 0.1 SOL to USDC...
+[2025-04-30 15:06:16] INFO: Jupiter connector initialized. Wallet: H9ZrtmHXE68vMHGWtwC7dfVkaX8V9vRQrAowTN9KXndN
+[2025-04-30 15:06:16] INFO: Wallet SOL balance: 0.237907834 SOL
+[2025-04-30 15:06:16] INFO: Jupiter fee optimization enabled: Using manual routing to avoid 0.1% fee
+[2025-04-30 15:06:16] INFO: Fee optimization level: basic
+[2025-04-30 15:06:16] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=100000000
+[2025-04-30 15:06:16] INFO: Successfully received Jupiter quote: inAmount=100000000, outAmount=14205549
+[2025-04-30 15:06:16] INFO: Quote received: 0.1 SOL = 14.205549 USDC
+[2025-04-30 15:06:16] INFO: Price: 1 SOL = 142.05549 USDC
+[2025-04-30 15:06:16] INFO: Fee: 0.00003 SOL
+[2025-04-30 15:06:16] INFO: Price impact: 0.0968%
+[2025-04-30 15:06:16] INFO: Route: Unknown
+[2025-04-30 15:06:16] INFO: 
+Testing USDC to SOL quote...
+[2025-04-30 15:06:16] INFO: Getting quote for 15 USDC to SOL...
+[2025-04-30 15:06:16] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=15000000
+[2025-04-30 15:06:16] INFO: Successfully received Jupiter quote: inAmount=15000000, outAmount=105559806
+[2025-04-30 15:06:16] INFO: Quote received: 15 USDC = 0.105559806 SOL
+[2025-04-30 15:06:16] INFO: Price: 1 USDC = 0.0070373204 SOL
+[2025-04-30 15:06:16] INFO: Fee: 0.0045 USDC
+[2025-04-30 15:06:16] INFO: Price impact: 0.0000%
+[2025-04-30 15:06:16] INFO: Route: Unknown
+[2025-04-30 15:06:16] INFO: Jupiter API test completed
+[2025-04-30 15:06:58] INFO: Starting Bybit-Jupiter Arbitrage Bot
+[2025-04-30 15:06:58] INFO: Using minimum profitability threshold: 0.50%
+[2025-04-30 15:06:58] INFO: Running in MAINNET mode
+[2025-04-30 15:06:58] INFO: Running in MONITOR-ONLY mode - trades will NOT be executed
+[2025-04-30 15:06:58] INFO: Trading pair: SOL/USDC with order amount: 0.1 SOL
+[2025-04-30 15:06:58] INFO: Execution interval: 5000ms
+[2025-04-30 15:06:58] INFO: Initializing Bybit connector...
+[2025-04-30 15:06:58] INFO: Using custom Bybit API endpoint: https://api.bybit.com
+[2025-04-30 15:06:58] INFO: Initializing Bybit connector for SOLUSDC on testnet
+[2025-04-30 15:06:58] INFO: Running in MONITOR-ONLY mode - trades will not be executed
+[2025-04-30 15:06:58] WARN: Bybit API key validation SKIPPED for testing
+[2025-04-30 15:06:58] WARN: Bybit connector running in MONITOR-ONLY mode - account validation skipped
+[2025-04-30 15:06:58] INFO: Initializing Jupiter connector...
+[2025-04-30 15:06:58] INFO: Using mainnet environment
+[2025-04-30 15:06:58] INFO: Initializing arbitrage strategy...
+[2025-04-30 15:06:58] INFO: Arbitrage strategy initialized in MONITOR-ONLY mode - trades will NOT be executed
+[2025-04-30 15:06:58] INFO: Starting arbitrage strategy for SOL/USDC
+[2025-04-30 15:06:58] INFO: Min profitability: 0.5%, Order amount: 0.1 SOL
+[2025-04-30 15:06:58] INFO: Bybit market data API accessible
+[2025-04-30 15:06:58] INFO: Current SOLUSDC price: 142.22
+[2025-04-30 15:06:58] INFO: Bybit connector initialized for SOLUSDC
+[2025-04-30 15:06:58] INFO: Jupiter connector initialized. Wallet: H9ZrtmHXE68vMHGWtwC7dfVkaX8V9vRQrAowTN9KXndN
+[2025-04-30 15:06:58] INFO: Wallet SOL balance: 0.237907834 SOL
+[2025-04-30 15:06:58] INFO: Jupiter fee optimization enabled: Using manual routing to avoid 0.1% fee
+[2025-04-30 15:06:58] INFO: Route priority set: Orca, Raydium, Serum
+[2025-04-30 15:06:58] INFO: Fee optimization level: basic
+[2025-04-30 15:06:58] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=14224000
+[2025-04-30 15:06:58] INFO: Jupiter connector initialized. Wallet: H9ZrtmHXE68vMHGWtwC7dfVkaX8V9vRQrAowTN9KXndN
+[2025-04-30 15:06:58] INFO: Wallet SOL balance: 0.237907834 SOL
+[2025-04-30 15:06:58] INFO: Jupiter fee optimization enabled: Using manual routing to avoid 0.1% fee
+[2025-04-30 15:06:58] INFO: Route priority set: Orca, Raydium, Serum
+[2025-04-30 15:06:58] INFO: Fee optimization level: basic
+[2025-04-30 15:06:58] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=100000000
+[2025-04-30 15:06:58] INFO: Successfully received Jupiter quote: inAmount=14224000, outAmount=100033931
+[2025-04-30 15:06:58] INFO: Successfully received Jupiter quote: inAmount=100000000, outAmount=14221546
+[2025-04-30 15:06:58] INFO: Price comparison - Bybit sell: 142.23, Jupiter buy: 142.21546
+[2025-04-30 15:06:58] INFO: Price comparison - Jupiter sell: 0.00703275667885264342, Bybit buy: 142.24
+[2025-04-30 15:06:58] WARN: Arbitrage: Buy SOL on Bybit ($14.238224) → Sell on Jupiter ($14.221546) | Profit: $-0.016678 (-0.1171%)
+[2025-04-30 15:06:58] WARN: Arbitrage: Buy USDC on Jupiter ($14.224) → Sell on Bybit ($14.208777) | Profit: $-0.015223 (-0.1070%)
+[2025-04-30 15:06:58] INFO: Trading pair details: {"symbol":"SOLUSDC","baseCoin":"SOL","quoteCoin":"USDC","innovation":"0","status":"Trading","marginTrading":"utaOnly","stTag":"0","lotSizeFilter":{"basePrecision":"0.001","quotePrecision":"0.00001","minOrderQty":"0.006","maxOrderQty":"148367.95252","minOrderAmt":"5","maxOrderAmt":"2000000"},"priceFilter":{"tickSize":"0.01"},"riskParameters":{"priceLimitRatioX":"0.05","priceLimitRatioY":"0.1"}}
+[2025-04-30 15:07:03] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=100000000
+[2025-04-30 15:07:03] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=14227000
+[2025-04-30 15:07:03] INFO: Successfully received Jupiter quote: inAmount=14227000, outAmount=100046271
+[2025-04-30 15:07:03] INFO: Successfully received Jupiter quote: inAmount=100000000, outAmount=14217956
+[2025-04-30 15:07:03] INFO: Price comparison - Bybit sell: 142.25, Jupiter buy: 142.17956
+[2025-04-30 15:07:03] INFO: Price comparison - Jupiter sell: 0.00703214106979686512, Bybit buy: 142.27
+[2025-04-30 15:07:03] WARN: Arbitrage: Buy SOL on Bybit ($14.241227) → Sell on Jupiter ($14.217956) | Profit: $-0.023271 (-0.1634%)
+[2025-04-30 15:07:03] WARN: Arbitrage: Buy USDC on Jupiter ($14.227) → Sell on Bybit ($14.210775) | Profit: $-0.016225 (-0.1140%)
+[2025-04-30 15:07:08] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=100000000
+[2025-04-30 15:07:08] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=14239000
+[2025-04-30 15:07:08] INFO: Successfully received Jupiter quote: inAmount=100000000, outAmount=14227206
+[2025-04-30 15:07:08] INFO: Successfully received Jupiter quote: inAmount=14239000, outAmount=100035103
+[2025-04-30 15:07:08] INFO: Price comparison - Bybit sell: 142.38, Jupiter buy: 142.27206
+[2025-04-30 15:07:08] INFO: Price comparison - Jupiter sell: 0.00702543036730107451, Bybit buy: 142.39
+[2025-04-30 15:07:08] WARN: Arbitrage: Buy SOL on Bybit ($14.253239) → Sell on Jupiter ($14.227206) | Profit: $-0.026033 (-0.1826%)
+[2025-04-30 15:07:08] WARN: Arbitrage: Buy USDC on Jupiter ($14.239) → Sell on Bybit ($14.223762) | Profit: $-0.015238 (-0.1070%)
+[2025-04-30 15:07:13] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=100000000
+[2025-04-30 15:07:13] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=14235000
+[2025-04-30 15:07:13] INFO: Successfully received Jupiter quote: inAmount=14235000, outAmount=100009717
+[2025-04-30 15:07:13] INFO: Successfully received Jupiter quote: inAmount=100000000, outAmount=14232583
+[2025-04-30 15:07:13] INFO: Price comparison - Bybit sell: 142.33, Jupiter buy: 142.32583
+[2025-04-30 15:07:13] INFO: Price comparison - Jupiter sell: 0.00702562114506498068, Bybit buy: 142.35
+[2025-04-30 15:07:13] WARN: Arbitrage: Buy SOL on Bybit ($14.249235) → Sell on Jupiter ($14.232583) | Profit: $-0.016652 (-0.1169%)
+[2025-04-30 15:07:13] WARN: Arbitrage: Buy USDC on Jupiter ($14.235) → Sell on Bybit ($14.218767) | Profit: $-0.016233 (-0.1140%)
+[2025-04-30 15:07:15] INFO: Received SIGINT signal. Shutting down...
+[2025-04-30 15:09:41] INFO: Starting Bybit-Jupiter Arbitrage Bot
+[2025-04-30 15:09:41] INFO: Using minimum profitability threshold: -0.20%
+[2025-04-30 15:09:41] INFO: Running in MAINNET mode
+[2025-04-30 15:09:41] INFO: Running in MONITOR-ONLY mode - trades will NOT be executed
+[2025-04-30 15:09:41] INFO: Trading pair: SOL/USDC with order amount: 0.01 SOL
+[2025-04-30 15:09:41] INFO: Execution interval: 5000ms
+[2025-04-30 15:09:41] INFO: Initializing Bybit connector...
+[2025-04-30 15:09:41] INFO: Using custom Bybit API endpoint: https://api.bybit.com
+[2025-04-30 15:09:41] INFO: Initializing Bybit connector for SOLUSDC on mainnet
+[2025-04-30 15:09:41] INFO: Initializing Jupiter connector...
+[2025-04-30 15:09:42] INFO: Using mainnet environment
+[2025-04-30 15:09:42] INFO: Initializing arbitrage strategy...
+[2025-04-30 15:09:42] INFO: Starting arbitrage strategy for SOL/USDC
+[2025-04-30 15:09:42] INFO: Min profitability: -0.2%, Order amount: 0.01 SOL
+[2025-04-30 15:09:42] INFO: Successfully connected to Bybit mainnet
+[2025-04-30 15:09:42] INFO: Jupiter connector initialized. Wallet: H9ZrtmHXE68vMHGWtwC7dfVkaX8V9vRQrAowTN9KXndN
+[2025-04-30 15:09:42] INFO: Wallet SOL balance: 0.237907834 SOL
+[2025-04-30 15:09:42] INFO: Jupiter fee optimization enabled: Using manual routing to avoid 0.1% fee
+[2025-04-30 15:09:42] INFO: Route priority set: Orca, Raydium, Serum
+[2025-04-30 15:09:42] INFO: Fee optimization level: basic
+[2025-04-30 15:09:42] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=10000000
+[2025-04-30 15:09:42] INFO: Jupiter connector initialized. Wallet: H9ZrtmHXE68vMHGWtwC7dfVkaX8V9vRQrAowTN9KXndN
+[2025-04-30 15:09:42] INFO: Wallet SOL balance: 0.237907834 SOL
+[2025-04-30 15:09:42] INFO: Jupiter fee optimization enabled: Using manual routing to avoid 0.1% fee
+[2025-04-30 15:09:42] INFO: Route priority set: Orca, Raydium, Serum
+[2025-04-30 15:09:42] INFO: Fee optimization level: basic
+[2025-04-30 15:09:42] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=1425200
+[2025-04-30 15:09:42] INFO: Successfully received Jupiter quote: inAmount=1425200, outAmount=10001078
+[2025-04-30 15:09:42] INFO: Successfully received Jupiter quote: inAmount=10000000, outAmount=1424967
+[2025-04-30 15:09:42] INFO: Price comparison - Bybit sell: 142.51, Jupiter buy: 142.4967
+[2025-04-30 15:09:42] INFO: Price comparison - Jupiter sell: 0.00701731546449621106, Bybit buy: 142.52
+[2025-04-30 15:09:42] WARN: Arbitrage: Buy SOL on Bybit ($1.4266252) → Sell on Jupiter ($1.424967) | Profit: $-0.0016582 (-0.1162%)
+[2025-04-30 15:09:42] WARN: Arbitrage: Buy USDC on Jupiter ($1.4252) → Sell on Bybit ($1.4236749) | Profit: $-0.0015251 (-0.1070%)
+[2025-04-30 15:09:43] INFO: Updated Bybit taker fee rate: 0.001
+[2025-04-30 15:09:43] INFO: Bybit connector initialized for SOLUSDC
+[2025-04-30 15:09:43] INFO: Trading pair details: {"symbol":"SOLUSDC","baseCoin":"SOL","quoteCoin":"USDC","innovation":"0","status":"Trading","marginTrading":"utaOnly","stTag":"0","lotSizeFilter":{"basePrecision":"0.001","quotePrecision":"0.00001","minOrderQty":"0.006","maxOrderQty":"148367.95252","minOrderAmt":"5","maxOrderAmt":"2000000"},"priceFilter":{"tickSize":"0.01"},"riskParameters":{"priceLimitRatioX":"0.05","priceLimitRatioY":"0.1"}}
+[2025-04-30 15:09:47] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=10000000
+[2025-04-30 15:09:47] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=1425300
+[2025-04-30 15:09:47] INFO: Successfully received Jupiter quote: inAmount=10000000, outAmount=1424877
+[2025-04-30 15:09:47] INFO: Successfully received Jupiter quote: inAmount=1425300, outAmount=10002328
+[2025-04-30 15:09:47] INFO: Price comparison - Bybit sell: 142.52, Jupiter buy: 142.4877
+[2025-04-30 15:09:47] INFO: Price comparison - Jupiter sell: 0.00701770013330526907, Bybit buy: 142.53
+[2025-04-30 15:09:47] WARN: Arbitrage: Buy SOL on Bybit ($1.4267253) → Sell on Jupiter ($1.424877) | Profit: $-0.0018483 (-0.1295%)
+[2025-04-30 15:09:47] WARN: Arbitrage: Buy USDC on Jupiter ($1.4253) → Sell on Bybit ($1.4237748) | Profit: $-0.0015252 (-0.1070%)
+[2025-04-30 15:09:52] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=10000000
+[2025-04-30 15:09:52] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=1425100
+[2025-04-30 15:09:52] INFO: Successfully received Jupiter quote: inAmount=1425100, outAmount=10001919
+[2025-04-30 15:09:52] INFO: Successfully received Jupiter quote: inAmount=10000000, outAmount=1424761
+[2025-04-30 15:09:52] INFO: Price comparison - Bybit sell: 142.5, Jupiter buy: 142.4761
+[2025-04-30 15:09:52] INFO: Price comparison - Jupiter sell: 0.00701839800715739246, Bybit buy: 142.51
+[2025-04-30 15:09:52] WARN: Arbitrage: Buy SOL on Bybit ($1.4265251) → Sell on Jupiter ($1.424761) | Profit: $-0.0017641 (-0.1237%)
+[2025-04-30 15:09:52] WARN: Arbitrage: Buy USDC on Jupiter ($1.4251) → Sell on Bybit ($1.423575) | Profit: $-0.001525 (-0.1070%)
+[2025-04-30 15:09:57] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=10000000
+[2025-04-30 15:09:57] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=1424700
+[2025-04-30 15:09:57] INFO: Successfully received Jupiter quote: inAmount=10000000, outAmount=1424479
+[2025-04-30 15:09:57] INFO: Successfully received Jupiter quote: inAmount=1424700, outAmount=9997650
+[2025-04-30 15:09:57] INFO: Price comparison - Bybit sell: 142.46, Jupiter buy: 142.4479
+[2025-04-30 15:09:57] INFO: Price comparison - Jupiter sell: 0.00701737207833228048, Bybit buy: 142.47
+[2025-04-30 15:09:57] WARN: Arbitrage: Buy SOL on Bybit ($1.4261247) → Sell on Jupiter ($1.424479) | Profit: $-0.0016457 (-0.1154%)
+[2025-04-30 15:09:57] WARN: Arbitrage: Buy USDC on Jupiter ($1.4247) → Sell on Bybit ($1.4231754) | Profit: $-0.0015246 (-0.1070%)
+[2025-04-30 15:10:02] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=10000000
+[2025-04-30 15:10:02] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=1424700
+[2025-04-30 15:10:02] INFO: Successfully received Jupiter quote: inAmount=10000000, outAmount=1424543
+[2025-04-30 15:10:02] INFO: Successfully received Jupiter quote: inAmount=1424700, outAmount=10004697
+[2025-04-30 15:10:02] INFO: Price comparison - Bybit sell: 142.45, Jupiter buy: 142.4543
+[2025-04-30 15:10:02] INFO: Price comparison - Jupiter sell: 0.00702231838281743525, Bybit buy: 142.47
+[2025-04-30 15:10:02] WARN: Arbitrage: Buy SOL on Bybit ($1.4261247) → Sell on Jupiter ($1.424543) | Profit: $-0.0015817 (-0.1109%)
+[2025-04-30 15:10:02] WARN: Arbitrage: Buy USDC on Jupiter ($1.4247) → Sell on Bybit ($1.4230755) | Profit: $-0.0016245 (-0.1140%)
+[2025-04-30 15:10:03] INFO: Received SIGINT signal. Shutting down...
+[2025-04-30 15:10:40] INFO: Starting Bybit-Jupiter Arbitrage Bot
+[2025-04-30 15:10:40] INFO: Using minimum profitability threshold: -0.20%
+[2025-04-30 15:10:40] INFO: Running in MAINNET mode
+[2025-04-30 15:10:40] INFO: Trading pair: SOL/USDC with order amount: 0.01 SOL
+[2025-04-30 15:10:40] INFO: Execution interval: 5000ms
+[2025-04-30 15:10:40] INFO: Initializing Bybit connector...
+[2025-04-30 15:10:40] INFO: Using custom Bybit API endpoint: https://api.bybit.com
+[2025-04-30 15:10:40] INFO: Initializing Bybit connector for SOLUSDC on mainnet
+[2025-04-30 15:10:40] INFO: Initializing Jupiter connector...
+[2025-04-30 15:10:40] INFO: Using mainnet environment
+[2025-04-30 15:10:40] INFO: Initializing arbitrage strategy...
+[2025-04-30 15:10:40] INFO: Starting arbitrage strategy for SOL/USDC
+[2025-04-30 15:10:40] INFO: Min profitability: -0.2%, Order amount: 0.01 SOL
+[2025-04-30 15:10:41] INFO: Successfully connected to Bybit mainnet
+[2025-04-30 15:10:41] INFO: Jupiter connector initialized. Wallet: H9ZrtmHXE68vMHGWtwC7dfVkaX8V9vRQrAowTN9KXndN
+[2025-04-30 15:10:41] INFO: Wallet SOL balance: 0.237907834 SOL
+[2025-04-30 15:10:41] INFO: Jupiter fee optimization enabled: Using manual routing to avoid 0.1% fee
+[2025-04-30 15:10:41] INFO: Route priority set: Orca, Raydium, Serum
+[2025-04-30 15:10:41] INFO: Fee optimization level: basic
+[2025-04-30 15:10:41] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=10000000
+[2025-04-30 15:10:41] INFO: Jupiter connector initialized. Wallet: H9ZrtmHXE68vMHGWtwC7dfVkaX8V9vRQrAowTN9KXndN
+[2025-04-30 15:10:41] INFO: Wallet SOL balance: 0.237907834 SOL
+[2025-04-30 15:10:41] INFO: Jupiter fee optimization enabled: Using manual routing to avoid 0.1% fee
+[2025-04-30 15:10:41] INFO: Route priority set: Orca, Raydium, Serum
+[2025-04-30 15:10:41] INFO: Fee optimization level: basic
+[2025-04-30 15:10:41] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=1423500
+[2025-04-30 15:10:41] INFO: Successfully received Jupiter quote: inAmount=1423500, outAmount=10003360
+[2025-04-30 15:10:41] INFO: Successfully received Jupiter quote: inAmount=10000000, outAmount=1422450
+[2025-04-30 15:10:41] INFO: Price comparison - Bybit sell: 142.34, Jupiter buy: 142.245
+[2025-04-30 15:10:41] INFO: Price comparison - Jupiter sell: 0.00702729891113452757, Bybit buy: 142.35
+[2025-04-30 15:10:41] WARN: Arbitrage: Buy SOL on Bybit ($1.4249235) → Sell on Jupiter ($1.42245) | Profit: $-0.0024735 (-0.1736%)
+[2025-04-30 15:10:41] WARN: Arbitrage: Buy USDC on Jupiter ($1.4235) → Sell on Bybit ($1.4219766) | Profit: $-0.0015234 (-0.1070%)
+[2025-04-30 15:10:41] INFO: Updated Bybit taker fee rate: 0.001
+[2025-04-30 15:10:41] INFO: Bybit connector initialized for SOLUSDC
+[2025-04-30 15:10:41] INFO: Trading pair details: {"symbol":"SOLUSDC","baseCoin":"SOL","quoteCoin":"USDC","innovation":"0","status":"Trading","marginTrading":"utaOnly","stTag":"0","lotSizeFilter":{"basePrecision":"0.001","quotePrecision":"0.00001","minOrderQty":"0.006","maxOrderQty":"148367.95252","minOrderAmt":"5","maxOrderAmt":"2000000"},"priceFilter":{"tickSize":"0.01"},"riskParameters":{"priceLimitRatioX":"0.05","priceLimitRatioY":"0.1"}}
+[2025-04-30 15:10:46] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=10000000
+[2025-04-30 15:10:46] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=1424100
+[2025-04-30 15:10:46] INFO: Successfully received Jupiter quote: inAmount=1424100, outAmount=10008062
+[2025-04-30 15:10:46] INFO: Successfully received Jupiter quote: inAmount=10000000, outAmount=1423148
+[2025-04-30 15:10:46] INFO: Price comparison - Bybit sell: 142.39, Jupiter buy: 142.3148
+[2025-04-30 15:10:46] INFO: Price comparison - Jupiter sell: 0.00702763991292746296, Bybit buy: 142.41
+[2025-04-30 15:10:46] WARN: Arbitrage: Buy SOL on Bybit ($1.4255241) → Sell on Jupiter ($1.423148) | Profit: $-0.0023761 (-0.1667%)
+[2025-04-30 15:10:46] WARN: Arbitrage: Buy USDC on Jupiter ($1.4241) → Sell on Bybit ($1.4224761) | Profit: $-0.0016239 (-0.1140%)
+[2025-04-30 15:10:51] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=10000000
+[2025-04-30 15:10:51] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=1424000
+[2025-04-30 15:10:51] INFO: Successfully received Jupiter quote: inAmount=1424000, outAmount=10002840
+[2025-04-30 15:10:51] INFO: Successfully received Jupiter quote: inAmount=10000000, outAmount=1423509
+[2025-04-30 15:10:51] INFO: Price comparison - Bybit sell: 142.38, Jupiter buy: 142.3509
+[2025-04-30 15:10:51] INFO: Price comparison - Jupiter sell: 0.00702446629213483146, Bybit buy: 142.4
+[2025-04-30 15:10:51] WARN: Arbitrage: Buy SOL on Bybit ($1.425424) → Sell on Jupiter ($1.423509) | Profit: $-0.001915 (-0.1343%)
+[2025-04-30 15:10:51] WARN: Arbitrage: Buy USDC on Jupiter ($1.424) → Sell on Bybit ($1.4223762) | Profit: $-0.0016238 (-0.1140%)
+[2025-04-30 15:10:56] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=10000000
+[2025-04-30 15:10:56] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=1423800
+[2025-04-30 15:10:56] INFO: Successfully received Jupiter quote: inAmount=10000000, outAmount=1423444
+[2025-04-30 15:10:56] INFO: Successfully received Jupiter quote: inAmount=1423800, outAmount=10001201
+[2025-04-30 15:10:56] INFO: Price comparison - Bybit sell: 142.37, Jupiter buy: 142.3444
+[2025-04-30 15:10:56] INFO: Price comparison - Jupiter sell: 0.00702430186823992134, Bybit buy: 142.38
+[2025-04-30 15:10:56] WARN: Arbitrage: Buy SOL on Bybit ($1.4252238) → Sell on Jupiter ($1.423444) | Profit: $-0.0017798 (-0.1249%)
+[2025-04-30 15:10:56] WARN: Arbitrage: Buy USDC on Jupiter ($1.4238) → Sell on Bybit ($1.4222763) | Profit: $-0.0015237 (-0.1070%)
+[2025-04-30 15:11:01] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=10000000
+[2025-04-30 15:11:01] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=1423300
+[2025-04-30 15:11:01] INFO: Successfully received Jupiter quote: inAmount=1423300, outAmount=9998120
+[2025-04-30 15:11:01] INFO: Successfully received Jupiter quote: inAmount=10000000, outAmount=1423176
+[2025-04-30 15:11:01] INFO: Price comparison - Bybit sell: 142.32, Jupiter buy: 142.3176
+[2025-04-30 15:11:01] INFO: Price comparison - Jupiter sell: 0.00702460479168130401, Bybit buy: 142.33
+[2025-04-30 15:11:01] WARN: Arbitrage: Buy SOL on Bybit ($1.4247233) → Sell on Jupiter ($1.423176) | Profit: $-0.0015473 (-0.1086%)
+[2025-04-30 15:11:01] WARN: Arbitrage: Buy USDC on Jupiter ($1.4233) → Sell on Bybit ($1.4217768) | Profit: $-0.0015232 (-0.1070%)
+[2025-04-30 15:11:03] INFO: Received SIGINT signal. Shutting down...
+[2025-04-30 15:11:59] INFO: Starting Bybit-Jupiter Arbitrage Bot
+[2025-04-30 15:11:59] INFO: Using minimum profitability threshold: -0.20%
+[2025-04-30 15:11:59] INFO: Running in MAINNET mode
+[2025-04-30 15:11:59] INFO: Trading pair: SOL/USDC with order amount: 0.01 SOL
+[2025-04-30 15:11:59] INFO: Execution interval: 5000ms
+[2025-04-30 15:11:59] INFO: Initializing Bybit connector...
+[2025-04-30 15:11:59] INFO: Using custom Bybit API endpoint: https://api.bybit.com
+[2025-04-30 15:11:59] INFO: Initializing Bybit connector for SOLUSDC on mainnet
+[2025-04-30 15:11:59] INFO: Initializing Jupiter connector...
+[2025-04-30 15:11:59] INFO: Using mainnet environment
+[2025-04-30 15:11:59] INFO: Initializing arbitrage strategy...
+[2025-04-30 15:11:59] INFO: Starting arbitrage strategy for SOL/USDC
+[2025-04-30 15:11:59] INFO: Min profitability: -0.2%, Order amount: 0.01 SOL
+[2025-04-30 15:11:59] INFO: Successfully connected to Bybit mainnet
+[2025-04-30 15:11:59] INFO: Jupiter connector initialized. Wallet: H9ZrtmHXE68vMHGWtwC7dfVkaX8V9vRQrAowTN9KXndN
+[2025-04-30 15:11:59] INFO: Wallet SOL balance: 0.237907834 SOL
+[2025-04-30 15:11:59] INFO: Jupiter fee optimization enabled: Using manual routing to avoid 0.1% fee
+[2025-04-30 15:11:59] INFO: Route priority set: Orca, Raydium, Serum
+[2025-04-30 15:11:59] INFO: Fee optimization level: basic
+[2025-04-30 15:11:59] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=1422800
+[2025-04-30 15:11:59] INFO: Jupiter connector initialized. Wallet: H9ZrtmHXE68vMHGWtwC7dfVkaX8V9vRQrAowTN9KXndN
+[2025-04-30 15:11:59] INFO: Wallet SOL balance: 0.237907834 SOL
+[2025-04-30 15:11:59] INFO: Jupiter fee optimization enabled: Using manual routing to avoid 0.1% fee
+[2025-04-30 15:11:59] INFO: Route priority set: Orca, Raydium, Serum
+[2025-04-30 15:11:59] INFO: Fee optimization level: basic
+[2025-04-30 15:11:59] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=10000000
+[2025-04-30 15:11:59] INFO: Successfully received Jupiter quote: inAmount=10000000, outAmount=1422243
+[2025-04-30 15:11:59] INFO: Successfully received Jupiter quote: inAmount=1422800, outAmount=10001716
+[2025-04-30 15:11:59] INFO: Price comparison - Bybit sell: 142.27, Jupiter buy: 142.2243
+[2025-04-30 15:11:59] INFO: Price comparison - Jupiter sell: 0.00702960078718020804, Bybit buy: 142.28
+[2025-04-30 15:11:59] WARN: Arbitrage: Buy SOL on Bybit ($1.4242228) → Sell on Jupiter ($1.422243) | Profit: $-0.0019798 (-0.1390%)
+[2025-04-30 15:11:59] WARN: Arbitrage: Buy USDC on Jupiter ($1.4228) → Sell on Bybit ($1.4212773) | Profit: $-0.0015227 (-0.1070%)
+[2025-04-30 15:11:59] INFO: Found arbitrage opportunity: DEX_TO_CEX
+[2025-04-30 15:11:59] INFO: Profit: -0.1070% (-0.0015227 USDC)
+[2025-04-30 15:11:59] INFO: Bybit price: 142.27, Jupiter price: 0.00702960078718020804
+[2025-04-30 15:11:59] INFO: Executing DEX_TO_CEX arbitrage
+[2025-04-30 15:11:59] INFO: Executing Jupiter swap: 1.4228 USDC → SOL on MAINNET
+[2025-04-30 15:11:59] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=1422800
+[2025-04-30 15:11:59] INFO: Successfully received Jupiter quote: inAmount=1422800, outAmount=10002484
+[2025-04-30 15:11:59] INFO: Got quote with price: 0.00703014056789429294, expected output: 0.010002484
+[2025-04-30 15:11:59] INFO: Requesting quote for swap with asLegacyTransaction=false
+[2025-04-30 15:11:59] INFO: Requesting swap transaction from Jupiter API
+[2025-04-30 15:11:59] INFO: Processing versioned transaction for mainnet
+[2025-04-30 15:11:59] INFO: Transaction sent: 36PRamfbTwmkJynhLfoZWda45daJWaVZP3FQdtAj1Q6gNAb23sV6nKCdwZLz1nqnjPYa5jPw1J6dhDNJLHS1F4B2
+[2025-04-30 15:11:59] INFO: View on explorer: https://solscan.io/tx/36PRamfbTwmkJynhLfoZWda45daJWaVZP3FQdtAj1Q6gNAb23sV6nKCdwZLz1nqnjPYa5jPw1J6dhDNJLHS1F4B2
+[2025-04-30 15:11:59] INFO: Waiting for transaction confirmation...
+[2025-04-30 15:11:59] INFO: Updated Bybit taker fee rate: 0.001
+[2025-04-30 15:11:59] INFO: Bybit connector initialized for SOLUSDC
+[2025-04-30 15:11:59] INFO: Trading pair details: {"symbol":"SOLUSDC","baseCoin":"SOL","quoteCoin":"USDC","innovation":"0","status":"Trading","marginTrading":"utaOnly","stTag":"0","lotSizeFilter":{"basePrecision":"0.001","quotePrecision":"0.00001","minOrderQty":"0.006","maxOrderQty":"148367.95252","minOrderAmt":"5","maxOrderAmt":"2000000"},"priceFilter":{"tickSize":"0.01"},"riskParameters":{"priceLimitRatioX":"0.05","priceLimitRatioY":"0.1"}}
+[2025-04-30 15:12:01] INFO: Transaction confirmed
+[2025-04-30 15:12:01] INFO: Swap executed on Jupiter: 36PRamfbTwmkJynhLfoZWda45daJWaVZP3FQdtAj1Q6gNAb23sV6nKCdwZLz1nqnjPYa5jPw1J6dhDNJLHS1F4B2
+[2025-04-30 15:12:01] INFO: Route used: Unknown
+[2025-04-30 15:12:01] INFO: Executed Jupiter swap from USDC to SOL
+[2025-04-30 15:12:01] INFO: Executing MAINNET Sell order for 0.01 SOLUSDC at MARKET price
+[2025-04-30 15:12:01] INFO: Order successfully submitted to Bybit. Order ID: 1940200485739042560
+[2025-04-30 15:12:01] INFO: Order details: Status=Filled, Price=0, Quantity=0.010
+[2025-04-30 15:12:01] INFO: Executed Bybit sell order for 0.01 SOL
+[2025-04-30 15:12:01] INFO: Arbitrage execution completed in 2260ms
+[2025-04-30 15:12:01] INFO: Expected profit: -0.0015227 USDC (-0.1070%)
+[2025-04-30 15:12:06] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=10000000
+[2025-04-30 15:12:06] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=1423500
+[2025-04-30 15:12:06] INFO: Successfully received Jupiter quote: inAmount=1423500, outAmount=10000961
+[2025-04-30 15:12:06] INFO: Successfully received Jupiter quote: inAmount=10000000, outAmount=1423142
+[2025-04-30 15:12:06] INFO: Price comparison - Bybit sell: 142.33, Jupiter buy: 142.3142
+[2025-04-30 15:12:06] INFO: Price comparison - Jupiter sell: 0.00702561362838075167, Bybit buy: 142.35
+[2025-04-30 15:12:06] WARN: Arbitrage: Buy SOL on Bybit ($1.4249235) → Sell on Jupiter ($1.423142) | Profit: $-0.0017815 (-0.1250%)
+[2025-04-30 15:12:06] WARN: Arbitrage: Buy USDC on Jupiter ($1.4235) → Sell on Bybit ($1.4218767) | Profit: $-0.0016233 (-0.1140%)
+[2025-04-30 15:12:06] INFO: Found arbitrage opportunity: DEX_TO_CEX
+[2025-04-30 15:12:06] INFO: Profit: -0.1140% (-0.0016233 USDC)
+[2025-04-30 15:12:06] INFO: Bybit price: 142.33, Jupiter price: 0.00702561362838075167
+[2025-04-30 15:12:06] INFO: Skipping execution - too soon after last opportunity
+[2025-04-30 15:12:11] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=10000000
+[2025-04-30 15:12:11] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=1423500
+[2025-04-30 15:12:11] INFO: Successfully received Jupiter quote: inAmount=1423500, outAmount=10001932
+[2025-04-30 15:12:11] INFO: Successfully received Jupiter quote: inAmount=10000000, outAmount=1423063
+[2025-04-30 15:12:11] INFO: Price comparison - Bybit sell: 142.32, Jupiter buy: 142.3063
+[2025-04-30 15:12:11] INFO: Price comparison - Jupiter sell: 0.00702629574991218827, Bybit buy: 142.35
+[2025-04-30 15:12:11] WARN: Arbitrage: Buy SOL on Bybit ($1.4249235) → Sell on Jupiter ($1.423063) | Profit: $-0.0018605 (-0.1306%)
+[2025-04-30 15:12:11] WARN: Arbitrage: Buy USDC on Jupiter ($1.4235) → Sell on Bybit ($1.4217768) | Profit: $-0.0017232 (-0.1211%)
+[2025-04-30 15:12:11] INFO: Found arbitrage opportunity: DEX_TO_CEX
+[2025-04-30 15:12:11] INFO: Profit: -0.1211% (-0.0017232 USDC)
+[2025-04-30 15:12:11] INFO: Bybit price: 142.32, Jupiter price: 0.00702629574991218827
+[2025-04-30 15:12:11] INFO: Executing DEX_TO_CEX arbitrage
+[2025-04-30 15:12:11] INFO: Executing Jupiter swap: 1.4235 USDC → SOL on MAINNET
+[2025-04-30 15:12:11] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=1423500
+[2025-04-30 15:12:11] INFO: Successfully received Jupiter quote: inAmount=1423500, outAmount=10001932
+[2025-04-30 15:12:11] INFO: Got quote with price: 0.00702629574991218827, expected output: 0.010001932
+[2025-04-30 15:12:11] INFO: Requesting quote for swap with asLegacyTransaction=false
+[2025-04-30 15:12:12] INFO: Requesting swap transaction from Jupiter API
+[2025-04-30 15:12:12] INFO: Processing versioned transaction for mainnet
+[2025-04-30 15:12:12] INFO: Transaction sent: 56RdwmR62Gm4Xo5V1kESJuUz7GHx484ucLwj2X5NDTEKw5XHWXyN1R8KMboCCAGaMEQP9WT8JFqM2EX5NEaoqQgu
+[2025-04-30 15:12:12] INFO: View on explorer: https://solscan.io/tx/56RdwmR62Gm4Xo5V1kESJuUz7GHx484ucLwj2X5NDTEKw5XHWXyN1R8KMboCCAGaMEQP9WT8JFqM2EX5NEaoqQgu
+[2025-04-30 15:12:12] INFO: Waiting for transaction confirmation...
+[2025-04-30 15:12:14] INFO: Transaction confirmed
+[2025-04-30 15:12:14] INFO: Swap executed on Jupiter: 56RdwmR62Gm4Xo5V1kESJuUz7GHx484ucLwj2X5NDTEKw5XHWXyN1R8KMboCCAGaMEQP9WT8JFqM2EX5NEaoqQgu
+[2025-04-30 15:12:14] INFO: Route used: Unknown
+[2025-04-30 15:12:14] INFO: Executed Jupiter swap from USDC to SOL
+[2025-04-30 15:12:14] INFO: Executing MAINNET Sell order for 0.01 SOLUSDC at MARKET price
+[2025-04-30 15:12:14] INFO: Order successfully submitted to Bybit. Order ID: 1940200597106202368
+[2025-04-30 15:12:15] INFO: Order details: Status=Filled, Price=0, Quantity=0.010
+[2025-04-30 15:12:15] INFO: Executed Bybit sell order for 0.01 SOL
+[2025-04-30 15:12:15] INFO: Arbitrage execution completed in 3061ms
+[2025-04-30 15:12:15] INFO: Expected profit: -0.0017232 USDC (-0.1211%)
+[2025-04-30 15:12:16] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=10000000
+[2025-04-30 15:12:16] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=1423700
+[2025-04-30 15:12:16] INFO: Successfully received Jupiter quote: inAmount=10000000, outAmount=1423055
+[2025-04-30 15:12:16] INFO: Successfully received Jupiter quote: inAmount=1423700, outAmount=9998000
+[2025-04-30 15:12:16] INFO: Price comparison - Bybit sell: 142.36, Jupiter buy: 142.3055
+[2025-04-30 15:12:16] INFO: Price comparison - Jupiter sell: 0.00702254688487743204, Bybit buy: 142.37
+[2025-04-30 15:12:16] WARN: Arbitrage: Buy SOL on Bybit ($1.4251237) → Sell on Jupiter ($1.423055) | Profit: $-0.0020687 (-0.1452%)
+[2025-04-30 15:12:16] WARN: Arbitrage: Buy USDC on Jupiter ($1.4237) → Sell on Bybit ($1.4221764) | Profit: $-0.0015236 (-0.1070%)
+[2025-04-30 15:12:16] INFO: Found arbitrage opportunity: DEX_TO_CEX
+[2025-04-30 15:12:16] INFO: Profit: -0.1070% (-0.0015236 USDC)
+[2025-04-30 15:12:16] INFO: Bybit price: 142.36, Jupiter price: 0.00702254688487743204
+[2025-04-30 15:12:16] INFO: Skipping execution - too soon after last opportunity
+[2025-04-30 15:12:18] INFO: Received SIGINT signal. Shutting down...
+[2025-04-30 15:13:53] INFO: Starting Bybit-Jupiter Arbitrage Bot
+[2025-04-30 15:13:53] INFO: Using minimum profitability threshold: 0.50%
+[2025-04-30 15:13:53] INFO: Running in MAINNET mode
+[2025-04-30 15:13:53] INFO: Trading pair: SOL/USDC with order amount: 0.1 SOL
+[2025-04-30 15:13:53] INFO: Execution interval: 5000ms
+[2025-04-30 15:13:53] INFO: Initializing Bybit connector...
+[2025-04-30 15:13:53] INFO: Using custom Bybit API endpoint: https://api.bybit.com
+[2025-04-30 15:13:53] INFO: Initializing Bybit connector for SOLUSDC on mainnet
+[2025-04-30 15:13:53] INFO: Initializing Jupiter connector...
+[2025-04-30 15:13:53] INFO: Using mainnet environment
+[2025-04-30 15:13:53] INFO: Initializing arbitrage strategy...
+[2025-04-30 15:13:53] INFO: Starting arbitrage strategy for SOL/USDC
+[2025-04-30 15:13:53] INFO: Min profitability: 0.5%, Order amount: 0.1 SOL
+[2025-04-30 15:13:54] INFO: Successfully connected to Bybit mainnet
+[2025-04-30 15:13:54] INFO: Jupiter connector initialized. Wallet: H9ZrtmHXE68vMHGWtwC7dfVkaX8V9vRQrAowTN9KXndN
+[2025-04-30 15:13:54] INFO: Wallet SOL balance: 0.257812278 SOL
+[2025-04-30 15:13:54] INFO: Jupiter fee optimization enabled: Using manual routing to avoid 0.1% fee
+[2025-04-30 15:13:54] INFO: Route priority set: Orca, Raydium, Serum
+[2025-04-30 15:13:54] INFO: Fee optimization level: basic
+[2025-04-30 15:13:54] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=14261000
+[2025-04-30 15:13:54] INFO: Jupiter connector initialized. Wallet: H9ZrtmHXE68vMHGWtwC7dfVkaX8V9vRQrAowTN9KXndN
+[2025-04-30 15:13:54] INFO: Wallet SOL balance: 0.257812278 SOL
+[2025-04-30 15:13:54] INFO: Jupiter fee optimization enabled: Using manual routing to avoid 0.1% fee
+[2025-04-30 15:13:54] INFO: Route priority set: Orca, Raydium, Serum
+[2025-04-30 15:13:54] INFO: Fee optimization level: basic
+[2025-04-30 15:13:54] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=100000000
+[2025-04-30 15:13:54] INFO: Successfully received Jupiter quote: inAmount=14261000, outAmount=100036205
+[2025-04-30 15:13:54] INFO: Successfully received Jupiter quote: inAmount=100000000, outAmount=14255363
+[2025-04-30 15:13:54] INFO: Price comparison - Bybit sell: 142.6, Jupiter buy: 142.55363
+[2025-04-30 15:13:54] INFO: Price comparison - Jupiter sell: 0.00701466972863053082, Bybit buy: 142.61
+[2025-04-30 15:13:54] WARN: Arbitrage: Buy SOL on Bybit ($14.275261) → Sell on Jupiter ($14.255363) | Profit: $-0.019898 (-0.1394%)
+[2025-04-30 15:13:54] WARN: Arbitrage: Buy USDC on Jupiter ($14.261) → Sell on Bybit ($14.24574) | Profit: $-0.01526 (-0.1070%)
+[2025-04-30 15:13:54] INFO: Updated Bybit taker fee rate: 0.001
+[2025-04-30 15:13:54] INFO: Bybit connector initialized for SOLUSDC
+[2025-04-30 15:13:54] INFO: Trading pair details: {"symbol":"SOLUSDC","baseCoin":"SOL","quoteCoin":"USDC","innovation":"0","status":"Trading","marginTrading":"utaOnly","stTag":"0","lotSizeFilter":{"basePrecision":"0.001","quotePrecision":"0.00001","minOrderQty":"0.006","maxOrderQty":"148367.95252","minOrderAmt":"5","maxOrderAmt":"2000000"},"priceFilter":{"tickSize":"0.01"},"riskParameters":{"priceLimitRatioX":"0.05","priceLimitRatioY":"0.1"}}
+[2025-04-30 15:13:59] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=100000000
+[2025-04-30 15:13:59] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=14259000
+[2025-04-30 15:13:59] INFO: Successfully received Jupiter quote: inAmount=14259000, outAmount=100005183
+[2025-04-30 15:13:59] INFO: Successfully received Jupiter quote: inAmount=100000000, outAmount=14251849
+[2025-04-30 15:13:59] INFO: Price comparison - Bybit sell: 142.58, Jupiter buy: 142.51849
+[2025-04-30 15:13:59] INFO: Price comparison - Jupiter sell: 0.00701347801388596676, Bybit buy: 142.59
+[2025-04-30 15:13:59] WARN: Arbitrage: Buy SOL on Bybit ($14.273259) → Sell on Jupiter ($14.251849) | Profit: $-0.02141 (-0.1500%)
+[2025-04-30 15:13:59] WARN: Arbitrage: Buy USDC on Jupiter ($14.259) → Sell on Bybit ($14.243742) | Profit: $-0.015258 (-0.1070%)
+[2025-04-30 15:14:04] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=100000000
+[2025-04-30 15:14:04] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=14257000
+[2025-04-30 15:14:04] INFO: Successfully received Jupiter quote: inAmount=14257000, outAmount=99991156
+[2025-04-30 15:14:04] INFO: Successfully received Jupiter quote: inAmount=100000000, outAmount=14257343
+[2025-04-30 15:14:04] INFO: Price comparison - Bybit sell: 142.55, Jupiter buy: 142.57343
+[2025-04-30 15:14:04] INFO: Price comparison - Jupiter sell: 0.00701347801080171144, Bybit buy: 142.57
+[2025-04-30 15:14:04] WARN: Arbitrage: Buy SOL on Bybit ($14.271257) → Sell on Jupiter ($14.257343) | Profit: $-0.013914 (-0.0975%)
+[2025-04-30 15:14:04] WARN: Arbitrage: Buy USDC on Jupiter ($14.257) → Sell on Bybit ($14.240745) | Profit: $-0.016255 (-0.1140%)
+[2025-04-30 15:14:09] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=100000000
+[2025-04-30 15:14:09] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=14249000
+[2025-04-30 15:14:09] INFO: Successfully received Jupiter quote: inAmount=14249000, outAmount=99917506
+[2025-04-30 15:14:09] INFO: Successfully received Jupiter quote: inAmount=100000000, outAmount=14246851
+[2025-04-30 15:14:09] INFO: Price comparison - Bybit sell: 142.48, Jupiter buy: 142.46851
+[2025-04-30 15:14:09] INFO: Price comparison - Jupiter sell: 0.00701224689451891361, Bybit buy: 142.49
+[2025-04-30 15:14:09] WARN: Arbitrage: Buy SOL on Bybit ($14.263249) → Sell on Jupiter ($14.246851) | Profit: $-0.016398 (-0.1150%)
+[2025-04-30 15:14:09] WARN: Arbitrage: Buy USDC on Jupiter ($14.249) → Sell on Bybit ($14.233752) | Profit: $-0.015248 (-0.1070%)
+[2025-04-30 15:14:12] INFO: Received SIGINT signal. Shutting down...
+[2025-04-30 15:14:49] INFO: Starting Bybit-Jupiter Arbitrage Bot
+[2025-04-30 15:14:49] INFO: Using minimum profitability threshold: 0.50%
+[2025-04-30 15:14:49] INFO: Running in MAINNET mode
+[2025-04-30 15:14:49] INFO: Trading pair: SOL/USDC with order amount: 0.1 SOL
+[2025-04-30 15:14:49] INFO: Execution interval: 5000ms
+[2025-04-30 15:14:49] INFO: Initializing Bybit connector...
+[2025-04-30 15:14:49] INFO: Using custom Bybit API endpoint: https://api.bybit.com
+[2025-04-30 15:14:49] INFO: Initializing Bybit connector for SOLUSDC on mainnet
+[2025-04-30 15:14:49] INFO: Initializing Jupiter connector...
+[2025-04-30 15:14:49] INFO: Using mainnet environment
+[2025-04-30 15:14:49] INFO: Initializing arbitrage strategy...
+[2025-04-30 15:14:49] INFO: Starting arbitrage strategy for SOL/USDC
+[2025-04-30 15:14:49] INFO: Min profitability: 0.5%, Order amount: 0.1 SOL
+[2025-04-30 15:14:49] INFO: Successfully connected to Bybit mainnet
+[2025-04-30 15:14:49] INFO: Jupiter connector initialized. Wallet: H9ZrtmHXE68vMHGWtwC7dfVkaX8V9vRQrAowTN9KXndN
+[2025-04-30 15:14:49] INFO: Wallet SOL balance: 0.257812278 SOL
+[2025-04-30 15:14:49] INFO: Jupiter fee optimization enabled: Using manual routing to avoid 0.1% fee
+[2025-04-30 15:14:49] INFO: Route priority set: Orca, Raydium, Serum
+[2025-04-30 15:14:49] INFO: Fee optimization level: basic
+[2025-04-30 15:14:49] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=14238000
+[2025-04-30 15:14:49] INFO: Jupiter connector initialized. Wallet: H9ZrtmHXE68vMHGWtwC7dfVkaX8V9vRQrAowTN9KXndN
+[2025-04-30 15:14:49] INFO: Wallet SOL balance: 0.257812278 SOL
+[2025-04-30 15:14:49] INFO: Jupiter fee optimization enabled: Using manual routing to avoid 0.1% fee
+[2025-04-30 15:14:49] INFO: Route priority set: Orca, Raydium, Serum
+[2025-04-30 15:14:49] INFO: Fee optimization level: basic
+[2025-04-30 15:14:49] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=100000000
+[2025-04-30 15:14:49] INFO: Successfully received Jupiter quote: inAmount=14238000, outAmount=99946382
+[2025-04-30 15:14:49] INFO: Successfully received Jupiter quote: inAmount=100000000, outAmount=14239851
+[2025-04-30 15:14:49] INFO: Price comparison - Bybit sell: 142.36, Jupiter buy: 142.39851
+[2025-04-30 15:14:49] INFO: Price comparison - Jupiter sell: 0.00701969251299339795, Bybit buy: 142.38
+[2025-04-30 15:14:49] WARN: Arbitrage: Buy SOL on Bybit ($14.252238) → Sell on Jupiter ($14.239851) | Profit: $-0.012387 (-0.0869%)
+[2025-04-30 15:14:49] WARN: Arbitrage: Buy USDC on Jupiter ($14.238) → Sell on Bybit ($14.221764) | Profit: $-0.016236 (-0.1140%)
+[2025-04-30 15:14:50] INFO: Updated Bybit taker fee rate: 0.001
+[2025-04-30 15:14:50] INFO: Bybit connector initialized for SOLUSDC
+[2025-04-30 15:14:50] INFO: Trading pair details: {"symbol":"SOLUSDC","baseCoin":"SOL","quoteCoin":"USDC","innovation":"0","status":"Trading","marginTrading":"utaOnly","stTag":"0","lotSizeFilter":{"basePrecision":"0.001","quotePrecision":"0.00001","minOrderQty":"0.006","maxOrderQty":"148367.95252","minOrderAmt":"5","maxOrderAmt":"2000000"},"priceFilter":{"tickSize":"0.01"},"riskParameters":{"priceLimitRatioX":"0.05","priceLimitRatioY":"0.1"}}
+[2025-04-30 15:14:55] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=100000000
+[2025-04-30 15:14:55] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=14238000
+[2025-04-30 15:14:55] INFO: Successfully received Jupiter quote: inAmount=100000000, outAmount=14235647
+[2025-04-30 15:14:55] INFO: Successfully received Jupiter quote: inAmount=14238000, outAmount=100009498
+[2025-04-30 15:14:55] INFO: Price comparison - Bybit sell: 142.37, Jupiter buy: 142.35647
+[2025-04-30 15:14:55] INFO: Price comparison - Jupiter sell: 0.00702412543896614693, Bybit buy: 142.38
+[2025-04-30 15:14:55] WARN: Arbitrage: Buy SOL on Bybit ($14.252238) → Sell on Jupiter ($14.235647) | Profit: $-0.016591 (-0.1164%)
+[2025-04-30 15:14:55] WARN: Arbitrage: Buy USDC on Jupiter ($14.238) → Sell on Bybit ($14.222763) | Profit: $-0.015237 (-0.1070%)
+[2025-04-30 15:15:00] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=100000000
+[2025-04-30 15:15:00] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=14238000
+[2025-04-30 15:15:00] INFO: Successfully received Jupiter quote: inAmount=100000000, outAmount=14235647
+[2025-04-30 15:15:00] INFO: Successfully received Jupiter quote: inAmount=14238000, outAmount=100011351
+[2025-04-30 15:15:00] INFO: Price comparison - Bybit sell: 142.36, Jupiter buy: 142.35647
+[2025-04-30 15:15:00] INFO: Price comparison - Jupiter sell: 0.00702425558364938896, Bybit buy: 142.38
+[2025-04-30 15:15:00] WARN: Arbitrage: Buy SOL on Bybit ($14.252238) → Sell on Jupiter ($14.235647) | Profit: $-0.016591 (-0.1164%)
+[2025-04-30 15:15:00] WARN: Arbitrage: Buy USDC on Jupiter ($14.238) → Sell on Bybit ($14.221764) | Profit: $-0.016236 (-0.1140%)
+[2025-04-30 15:15:05] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=100000000
+[2025-04-30 15:15:05] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=14238000
+[2025-04-30 15:15:05] INFO: Successfully received Jupiter quote: inAmount=14238000, outAmount=100009962
+[2025-04-30 15:15:05] INFO: Successfully received Jupiter quote: inAmount=100000000, outAmount=14235888
+[2025-04-30 15:15:05] INFO: Price comparison - Bybit sell: 142.37, Jupiter buy: 142.35888
+[2025-04-30 15:15:05] INFO: Price comparison - Jupiter sell: 0.00702415802781289507, Bybit buy: 142.38
+[2025-04-30 15:15:05] WARN: Arbitrage: Buy SOL on Bybit ($14.252238) → Sell on Jupiter ($14.235888) | Profit: $-0.01635 (-0.1147%)
+[2025-04-30 15:15:05] WARN: Arbitrage: Buy USDC on Jupiter ($14.238) → Sell on Bybit ($14.222763) | Profit: $-0.015237 (-0.1070%)
+[2025-04-30 15:15:09] INFO: Received SIGINT signal. Shutting down...
+[2025-04-30 15:15:56] INFO: Starting Bybit-Jupiter Arbitrage Bot
+[2025-04-30 15:15:56] INFO: Using minimum profitability threshold: -0.20%
+[2025-04-30 15:15:56] INFO: Running in MAINNET mode
+[2025-04-30 15:15:56] INFO: Trading pair: SOL/USDC with order amount: 0.01 SOL
+[2025-04-30 15:15:56] INFO: Execution interval: 5000ms
+[2025-04-30 15:15:56] INFO: Initializing Bybit connector...
+[2025-04-30 15:15:56] INFO: Using custom Bybit API endpoint: https://api.bybit.com
+[2025-04-30 15:15:56] INFO: Initializing Bybit connector for SOLUSDC on mainnet
+[2025-04-30 15:15:56] INFO: Initializing Jupiter connector...
+[2025-04-30 15:15:56] INFO: Using mainnet environment
+[2025-04-30 15:15:56] INFO: Initializing arbitrage strategy...
+[2025-04-30 15:15:56] INFO: Starting arbitrage strategy for SOL/USDC
+[2025-04-30 15:15:56] INFO: Min profitability: -0.2%, Order amount: 0.01 SOL
+[2025-04-30 15:15:57] INFO: Successfully connected to Bybit mainnet
+[2025-04-30 15:15:57] INFO: Jupiter connector initialized. Wallet: H9ZrtmHXE68vMHGWtwC7dfVkaX8V9vRQrAowTN9KXndN
+[2025-04-30 15:15:57] INFO: Wallet SOL balance: 0.257812278 SOL
+[2025-04-30 15:15:57] INFO: Jupiter fee optimization enabled: Using manual routing to avoid 0.1% fee
+[2025-04-30 15:15:57] INFO: Route priority set: Orca, Raydium, Serum
+[2025-04-30 15:15:57] INFO: Fee optimization level: basic
+[2025-04-30 15:15:57] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=1426700
+[2025-04-30 15:15:57] INFO: Jupiter connector initialized. Wallet: H9ZrtmHXE68vMHGWtwC7dfVkaX8V9vRQrAowTN9KXndN
+[2025-04-30 15:15:57] INFO: Wallet SOL balance: 0.257812278 SOL
+[2025-04-30 15:15:57] INFO: Jupiter fee optimization enabled: Using manual routing to avoid 0.1% fee
+[2025-04-30 15:15:57] INFO: Route priority set: Orca, Raydium, Serum
+[2025-04-30 15:15:57] INFO: Fee optimization level: basic
+[2025-04-30 15:15:57] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=10000000
+[2025-04-30 15:15:57] INFO: Successfully received Jupiter quote: inAmount=10000000, outAmount=1426357
+[2025-04-30 15:15:57] INFO: Successfully received Jupiter quote: inAmount=1426700, outAmount=10003280
+[2025-04-30 15:15:57] INFO: Price comparison - Bybit sell: 142.65, Jupiter buy: 142.6357
+[2025-04-30 15:15:57] INFO: Price comparison - Jupiter sell: 0.00701148104016261302, Bybit buy: 142.67
+[2025-04-30 15:15:57] WARN: Arbitrage: Buy SOL on Bybit ($1.4281267) → Sell on Jupiter ($1.426357) | Profit: $-0.0017697 (-0.1239%)
+[2025-04-30 15:15:57] WARN: Arbitrage: Buy USDC on Jupiter ($1.4267) → Sell on Bybit ($1.4250735) | Profit: $-0.0016265 (-0.1140%)
+[2025-04-30 15:15:57] INFO: Found arbitrage opportunity: DEX_TO_CEX
+[2025-04-30 15:15:57] INFO: Profit: -0.1140% (-0.0016265 USDC)
+[2025-04-30 15:15:57] INFO: Bybit price: 142.65, Jupiter price: 0.00701148104016261302
+[2025-04-30 15:15:57] INFO: Executing DEX_TO_CEX arbitrage
+[2025-04-30 15:15:57] INFO: Executing Jupiter swap: 1.4267 USDC → SOL on MAINNET
+[2025-04-30 15:15:57] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=1426700
+[2025-04-30 15:15:57] INFO: Successfully received Jupiter quote: inAmount=1426700, outAmount=9999060
+[2025-04-30 15:15:57] INFO: Got quote with price: 0.00700852316534660405, expected output: 0.00999906
+[2025-04-30 15:15:57] INFO: Requesting quote for swap with asLegacyTransaction=false
+[2025-04-30 15:15:57] INFO: Requesting swap transaction from Jupiter API
+[2025-04-30 15:15:57] INFO: Processing versioned transaction for mainnet
+[2025-04-30 15:15:57] INFO: Transaction sent: pzB2prXPvxT732SaJTCj2UGjaQaqxFP8AayeWVCujVgJNAXNeTn57zbXuEvsU6fgM2ESoCNyZa7KbJqDabmqrG2
+[2025-04-30 15:15:57] INFO: View on explorer: https://solscan.io/tx/pzB2prXPvxT732SaJTCj2UGjaQaqxFP8AayeWVCujVgJNAXNeTn57zbXuEvsU6fgM2ESoCNyZa7KbJqDabmqrG2
+[2025-04-30 15:15:57] INFO: Waiting for transaction confirmation...
+[2025-04-30 15:15:57] INFO: Updated Bybit taker fee rate: 0.001
+[2025-04-30 15:15:57] INFO: Bybit connector initialized for SOLUSDC
+[2025-04-30 15:15:57] INFO: Trading pair details: {"symbol":"SOLUSDC","baseCoin":"SOL","quoteCoin":"USDC","innovation":"0","status":"Trading","marginTrading":"utaOnly","stTag":"0","lotSizeFilter":{"basePrecision":"0.001","quotePrecision":"0.00001","minOrderQty":"0.006","maxOrderQty":"148367.95252","minOrderAmt":"5","maxOrderAmt":"2000000"},"priceFilter":{"tickSize":"0.01"},"riskParameters":{"priceLimitRatioX":"0.05","priceLimitRatioY":"0.1"}}
+[2025-04-30 15:16:02] INFO: Transaction confirmed
+[2025-04-30 15:16:02] INFO: Swap executed on Jupiter: pzB2prXPvxT732SaJTCj2UGjaQaqxFP8AayeWVCujVgJNAXNeTn57zbXuEvsU6fgM2ESoCNyZa7KbJqDabmqrG2
+[2025-04-30 15:16:02] INFO: Route used: Unknown
+[2025-04-30 15:16:02] INFO: Executed Jupiter swap from USDC to SOL
+[2025-04-30 15:16:02] INFO: Executing MAINNET Sell order for 0.01 SOLUSDC at MARKET price
+[2025-04-30 15:16:02] INFO: Order successfully submitted to Bybit. Order ID: 1940202509440390912
+[2025-04-30 15:16:02] INFO: Order details: Status=Filled, Price=0, Quantity=0.010
+[2025-04-30 15:16:02] INFO: Executed Bybit sell order for 0.01 SOL
+[2025-04-30 15:16:02] INFO: Arbitrage execution completed in 5742ms
+[2025-04-30 15:16:02] INFO: Expected profit: -0.0016265 USDC (-0.1140%)
+[2025-04-30 15:16:08] INFO: Full Jupiter quote request: inputMint=So11111111111111111111111111111111111111112, outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, amount=10000000
+[2025-04-30 15:16:08] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=1427300
+[2025-04-30 15:16:08] INFO: Successfully received Jupiter quote: inAmount=1427300, outAmount=10000121
+[2025-04-30 15:16:08] INFO: Successfully received Jupiter quote: inAmount=10000000, outAmount=1427188
+[2025-04-30 15:16:08] INFO: Price comparison - Bybit sell: 142.72, Jupiter buy: 142.7188
+[2025-04-30 15:16:08] INFO: Price comparison - Jupiter sell: 0.0070063203250893295, Bybit buy: 142.73
+[2025-04-30 15:16:08] WARN: Arbitrage: Buy SOL on Bybit ($1.4287273) → Sell on Jupiter ($1.427188) | Profit: $-0.0015393 (-0.1077%)
+[2025-04-30 15:16:08] WARN: Arbitrage: Buy USDC on Jupiter ($1.4273) → Sell on Bybit ($1.4257728) | Profit: $-0.0015272 (-0.1070%)
+[2025-04-30 15:16:08] INFO: Found arbitrage opportunity: DEX_TO_CEX
+[2025-04-30 15:16:08] INFO: Profit: -0.1070% (-0.0015272 USDC)
+[2025-04-30 15:16:08] INFO: Bybit price: 142.72, Jupiter price: 0.0070063203250893295
+[2025-04-30 15:16:08] INFO: Executing DEX_TO_CEX arbitrage
+[2025-04-30 15:16:08] INFO: Executing Jupiter swap: 1.4273 USDC → SOL on MAINNET
+[2025-04-30 15:16:08] INFO: Full Jupiter quote request: inputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v, outputMint=So11111111111111111111111111111111111111112, amount=1427300
+[2025-04-30 15:16:08] INFO: Successfully received Jupiter quote: inAmount=1427300, outAmount=10000121
+[2025-04-30 15:16:08] INFO: Got quote with price: 0.0070063203250893295, expected output: 0.010000121
+[2025-04-30 15:16:08] INFO: Requesting quote for swap with asLegacyTransaction=false
+[2025-04-30 15:16:08] INFO: Requesting swap transaction from Jupiter API
+[2025-04-30 15:16:08] INFO: Processing versioned transaction for mainnet
+[2025-04-30 15:16:08] INFO: Transaction sent: 5zaFG72QWh63CwNMxi1chqKicsvHDb8buRekSLc71AgPLNt9q7Eh88W46qsikMrH6yzW43LqUz7b1tDpcZKvHp9C
+[2025-04-30 15:16:08] INFO: View on explorer: https://solscan.io/tx/5zaFG72QWh63CwNMxi1chqKicsvHDb8buRekSLc71AgPLNt9q7Eh88W46qsikMrH6yzW43LqUz7b1tDpcZKvHp9C
+[2025-04-30 15:16:08] INFO: Waiting for transaction confirmation...
+[2025-04-30 15:16:09] INFO: Received SIGINT signal. Shutting down...

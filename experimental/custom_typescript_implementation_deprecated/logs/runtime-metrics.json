@@ -1,0 +1,79 @@
+{
+  "records": [
+    {
+      "timestamp": "2025-04-30T15:15:57.116Z",
+      "operation": "bybit_orderbook_fetch",
+      "duration": 244,
+      "successful": true
+    },
+    {
+      "timestamp": "2025-04-30T15:15:57.232Z",
+      "operation": "jupiter_quote",
+      "duration": 116,
+      "successful": true
+    },
+    {
+      "timestamp": "2025-04-30T15:15:57.234Z",
+      "operation": "total_detection",
+      "duration": 362,
+      "successful": true
+    },
+    {
+      "timestamp": "2025-04-30T15:16:08.148Z",
+      "operation": "bybit_orderbook_fetch",
+      "duration": 171,
+      "successful": true
+    },
+    {
+      "timestamp": "2025-04-30T15:16:08.210Z",
+      "operation": "jupiter_quote",
+      "duration": 62,
+      "successful": true
+    },
+    {
+      "timestamp": "2025-04-30T15:16:08.211Z",
+      "operation": "total_detection",
+      "duration": 234,
+      "successful": true
+    }
+  ],
+  "summary": {
+    "bybit_orderbook_fetch": {
+      "count": 2,
+      "successCount": 2,
+      "failureCount": 0,
+      "successRate": 1,
+      "min": 171,
+      "max": 244,
+      "avg": 207.5,
+      "median": 244,
+      "p95": 244,
+      "p99": 244
+    },
+    "jupiter_quote": {
+      "count": 2,
+      "successCount": 2,
+      "failureCount": 0,
+      "successRate": 1,
+      "min": 62,
+      "max": 116,
+      "avg": 89,
+      "median": 116,
+      "p95": 116,
+      "p99": 116
+    },
+    "total_detection": {
+      "count": 2,
+      "successCount": 2,
+      "failureCount": 0,
+      "successRate": 1,
+      "min": 234,
+      "max": 362,
+      "avg": 298,
+      "median": 362,
+      "p95": 362,
+      "p99": 362
+    }
+  },
+  "timestamp": "2025-04-30T15:16:09.216Z"
+}

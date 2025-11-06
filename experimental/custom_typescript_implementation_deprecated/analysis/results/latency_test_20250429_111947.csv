@@ -1,0 +1,10 @@
+Metric,Bybit,Jupiter,Full Round Trip
+Min Latency (ms),157.85,21.95,180.07
+Max Latency (ms),197.13,56.91,489.55
+Avg Latency (ms),160.59,28.33,219.54
+Median Latency (ms),158.55,26.20,184.04
+P95 Latency (ms),162.24,36.94,489.23
+P99 Latency (ms),190.15,52.92,489.48
+Std Dev (ms),8.63,7.76,92.85
+Success Rate (%),100.00,100.00,100.00
+Avg Price,148.92,148.97,N/A
